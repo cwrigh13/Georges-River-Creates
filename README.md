@@ -48,6 +48,10 @@ GitHub Pages serves the root of the `main` branch (Settings > Pages > Deploy fro
 
 HTML, Tailwind CSS (Play CDN) and plain JavaScript.
 
+## Author
+
+Built by [Court Laszlo Wright](https://www.cwrigh13.com/).
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
